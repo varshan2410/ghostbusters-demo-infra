@@ -1,0 +1,5 @@
+# Replace @YOUR_GITHUB_USERNAME before publishing this repository.
+*.tf @YOUR_GITHUB_USERNAME
+**/*.tf @YOUR_GITHUB_USERNAME
+*.tfvars @YOUR_GITHUB_USERNAME
+environments/* @YOUR_GITHUB_USERNAME
