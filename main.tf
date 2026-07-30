@@ -15,6 +15,7 @@ provider "aws" {
       Environment = "non-production"
       ManagedBy   = "Terraform"
       Project     = "ghostbusters-demo"
+      GhostBustersRepository = "varshan2410/ghostbusters-demo-infra"
     }
   }
 }
@@ -46,10 +47,12 @@ resource "aws_instance" "demo_nonprod" {
   vpc_security_group_ids      = [aws_security_group.demo_nonprod.id]
 
   tags = {
-    Name = "ghostbusters-demo-nonprod-ec2"
+    Name                         = "ghostbusters-demo-nonprod-ec2"
+    GhostBustersTerraformAddress = "aws_instance.demo_nonprod"
   }
 
   volume_tags = {
-    Name = "ghostbusters-demo-nonprod-root-ebs"
+    Name                         = "ghostbusters-demo-nonprod-root-ebs"
+    GhostBustersTerraformAddress = "aws_instance.demo_nonprod"
   }
 }
