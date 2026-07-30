@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "AWS region for the GhostBusters Terraform PR Review demo."
   type        = string
-  default     = "us-east-1"
+  default     = "ap-south-1"
 }
 
 variable "ami_id" {
